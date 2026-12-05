@@ -1,0 +1,40 @@
+{
+  "name": "Arrismere",
+  "tagline": "Modern homes, west GTA",
+  "description": "Arrismere Realty is a made-up boutique brokerage for modern luxury homes in Mississauga and Oakville. Sample design by Northpage.",
+  "colors": { "bg": "#1A1612", "bg2": "#15110E", "text": "#EAE1D3", "cream": "#F4EDE3", "accent": "#E8B86D", "line": "rgba(196,180,154,.22)" },
+  "fonts": { "serif": "'Fraunces', Georgia, serif", "sans": "'DM Sans', system-ui, sans-serif", "href": "https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300&family=DM+Sans:wght@400;500;600&display=swap" },
+  "cta": { "label": "Book a private showing", "slug": "enquire" },
+  "pages": [
+    { "slug": "", "label": "Home" },
+    { "slug": "residences", "label": "Residences", "blurb": "A small, hand-picked list of modern homes in Mississauga, Oakville and the west GTA." },
+    { "slug": "the-approach", "label": "The Approach", "blurb": "How we present, price and show a home, and why we keep our list short." },
+    { "slug": "enquire", "label": "Enquire", "blurb": "Ask about a home, book a private showing, or talk to us about selling yours." }
+  ],
+  "hero": {
+    "poster": "hero/poster.webp",
+    "desktop": { "dir": "hero/d", "count": 96 },
+    "mobile": { "dir": "hero/m", "count": 96 },
+    "scrollHeight": "440vh",
+    "beats": [
+      { "from": 0.0, "to": 0.22, "pos": "top", "kicker": "Arrismere Realty · West GTA", "text": "Come home at golden hour." },
+      { "from": 0.36, "to": 0.58, "pos": "left", "text": "The first look matters most." },
+      { "from": 0.74, "to": 1.0, "pos": "bottom", "text": "Modern homes, shown with care.", "sub": "A short list of contemporary houses in Mississauga and Oakville, each one shown in private." }
+    ]
+  },
+  "home": {
+    "intro": { "kicker": "The brokerage", "title": "We list fewer homes, so each one gets our full attention.", "body": "From the walk up the path to the first step inside, we plan every showing around how a home feels, not just its square footage." },
+    "cards": [
+      { "meta": "Lorne Park, Mississauga · 5 bed · $4,850,000", "title": "The Limestone House", "body": "Sand limestone, a walnut pivot door and a double-height living room that glows at dusk." },
+      { "meta": "Old Oakville · 4 bed · $6,200,000", "title": "Maple Court", "body": "A low, quiet house around a courtyard garden, ten minutes from the lake." },
+      { "meta": "Mineola, Mississauga · 4 bed · $3,975,000", "title": "The Linear Residence", "body": "Long rooms, wide glass and a kitchen that opens straight onto the terrace." }
+    ],
+    "quote": { "text": "“They understood the house before they ever listed it.”", "by": "A seller, Oakville" },
+    "cta": { "title": "See it in person, privately.", "body": "Tell us which home caught your eye and when suits you. We'll handle the rest." }
+  },
+  "footer": {
+    "line": "A made-up boutique brokerage. Listings shown are invented.",
+    "address": ["150 Lakeshore Rd E, Suite 2 (sample address)", "Oakville, ON"],
+    "hours": ["Showings by appointment", "Mon–Sat 9–7"]
+  }
+}
