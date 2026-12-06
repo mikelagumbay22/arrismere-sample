@@ -1,40 +1,1730 @@
 {
-  "name": "Arrismere",
-  "tagline": "Modern homes, west GTA",
-  "description": "Arrismere Realty is a made-up boutique brokerage for modern luxury homes in Mississauga and Oakville. Sample design by Northpage.",
-  "colors": { "bg": "#1A1612", "bg2": "#15110E", "text": "#EAE1D3", "cream": "#F4EDE3", "accent": "#E8B86D", "line": "rgba(196,180,154,.22)" },
-  "fonts": { "serif": "'Fraunces', Georgia, serif", "sans": "'DM Sans', system-ui, sans-serif", "href": "https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300&family=DM+Sans:wght@400;500;600&display=swap" },
-  "cta": { "label": "Book a private showing", "slug": "enquire" },
-  "pages": [
-    { "slug": "", "label": "Home" },
-    { "slug": "residences", "label": "Residences", "blurb": "A small, hand-picked list of modern homes in Mississauga, Oakville and the west GTA." },
-    { "slug": "the-approach", "label": "The Approach", "blurb": "How we present, price and show a home, and why we keep our list short." },
-    { "slug": "enquire", "label": "Enquire", "blurb": "Ask about a home, book a private showing, or talk to us about selling yours." }
-  ],
-  "hero": {
-    "poster": "hero/poster.webp",
-    "desktop": { "dir": "hero/d", "count": 96 },
-    "mobile": { "dir": "hero/m", "count": 96 },
-    "scrollHeight": "440vh",
-    "beats": [
-      { "from": 0.0, "to": 0.22, "pos": "top", "kicker": "Arrismere Realty · West GTA", "text": "Come home at golden hour." },
-      { "from": 0.36, "to": 0.58, "pos": "left", "text": "The first look matters most." },
-      { "from": 0.74, "to": 1.0, "pos": "bottom", "text": "Modern homes, shown with care.", "sub": "A short list of contemporary houses in Mississauga and Oakville, each one shown in private." }
-    ]
+ "name": "Arrismere",
+ "tagline": "Luxury homes across the GTA",
+ "description": "Arrismere Realty is a made-up boutique brokerage for modern luxury homes in Mississauga and Oakville. Sample design by Northpage.",
+ "colors": {
+  "bg": "#1A1612",
+  "bg2": "#15110E",
+  "text": "#EAE1D3",
+  "cream": "#F4EDE3",
+  "accent": "#E8B86D",
+  "line": "rgba(196,180,154,.22)"
+ },
+ "fonts": {
+  "serif": "'Fraunces', Georgia, serif",
+  "sans": "'DM Sans', system-ui, sans-serif",
+  "href": "https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300&family=DM+Sans:wght@400;500;600&display=swap"
+ },
+ "cta": {
+  "label": "Book a private showing",
+  "slug": "enquire"
+ },
+ "pages": [
+  {
+   "slug": "",
+   "label": "Home"
   },
-  "home": {
-    "intro": { "kicker": "The brokerage", "title": "We list fewer homes, so each one gets our full attention.", "body": "From the walk up the path to the first step inside, we plan every showing around how a home feels, not just its square footage." },
-    "cards": [
-      { "meta": "Lorne Park, Mississauga · 5 bed · $4,850,000", "title": "The Limestone House", "body": "Sand limestone, a walnut pivot door and a double-height living room that glows at dusk." },
-      { "meta": "Old Oakville · 4 bed · $6,200,000", "title": "Maple Court", "body": "A low, quiet house around a courtyard garden, ten minutes from the lake." },
-      { "meta": "Mineola, Mississauga · 4 bed · $3,975,000", "title": "The Linear Residence", "body": "Long rooms, wide glass and a kitchen that opens straight onto the terrace." }
-    ],
-    "quote": { "text": "“They understood the house before they ever listed it.”", "by": "A seller, Oakville" },
-    "cta": { "title": "See it in person, privately.", "body": "Tell us which home caught your eye and when suits you. We'll handle the rest." }
+  {
+   "slug": "residences",
+   "label": "Residences",
+   "blurb": "Featured luxury homes for sale across the GTA.",
+   "sections": [
+    {
+     "type": "pageHero",
+     "image": "oak-ext",
+     "kicker": "Residences",
+     "title": "Homes on the market",
+     "body": "Eight homes, each visited, photographed and written up by our own team. Filter by neighbourhood below."
+    },
+    {
+     "type": "listings",
+     "filter": true
+    },
+    {
+     "type": "ctaBand",
+     "title": "Not seeing the right one?",
+     "body": "Many of our homes sell privately before they are listed. Tell us what you are looking for.",
+     "cta": {
+      "label": "Talk to a buyer specialist",
+      "slug": "enquire"
+     }
+    }
+   ]
   },
-  "footer": {
-    "line": "A made-up boutique brokerage. Listings shown are invented.",
-    "address": ["150 Lakeshore Rd E, Suite 2 (sample address)", "Oakville, ON"],
-    "hours": ["Showings by appointment", "Mon–Sat 9–7"]
+  {
+   "slug": "sold",
+   "label": "Sold",
+   "blurb": "Recently sold homes and client testimonials.",
+   "sections": [
+    {
+     "type": "pageHero",
+     "image": "dining-3",
+     "kicker": "Sold & stories",
+     "title": "Recently sold",
+     "body": "A few of the homes we have helped sell this year, and what our clients said."
+    },
+    {
+     "type": "sold",
+     "items": [
+      {
+       "title": "The Orchard House",
+       "area": "Old Oakville",
+       "when": "Sold October 2026",
+       "price": "$5,925,000",
+       "detail": "98% of asking · 11 days on market",
+       "image": "liv-2"
+      },
+      {
+       "title": "Maple Court",
+       "area": "Oakville",
+       "when": "Sold September 2026",
+       "price": "$6,150,000",
+       "detail": "Sold over asking · multiple offers",
+       "image": "dining-3"
+      },
+      {
+       "title": "Ravine View",
+       "area": "Rosedale",
+       "when": "Sold August 2026",
+       "price": "$8,400,000",
+       "detail": "Off-market sale · private buyer",
+       "image": "study-2"
+      },
+      {
+       "title": "The Linear Residence",
+       "area": "Mineola, Mississauga",
+       "when": "Sold July 2026",
+       "price": "$3,890,000",
+       "detail": "97% of asking · 18 days on market",
+       "image": "kit-5"
+      },
+      {
+       "title": "Cedar Hollow",
+       "area": "King City",
+       "when": "Sold June 2026",
+       "price": "$7,250,000",
+       "detail": "Sold to a relocating family",
+       "image": "patio-2"
+      },
+      {
+       "title": "The Boathouse",
+       "area": "Port Credit",
+       "when": "Sold May 2026",
+       "price": "$2,640,000",
+       "detail": "Sold over asking in 6 days",
+       "image": "terrace"
+      }
+     ]
+    },
+    {
+     "type": "stats",
+     "kicker": "Market snapshot · Q4 2026",
+     "title": "Luxury homes across the west GTA",
+     "items": [
+      {
+       "value": "$4.9M",
+       "label": "Median sale price",
+       "note": "Homes over $2.5M"
+      },
+      {
+       "value": "23",
+       "label": "Average days on market"
+      },
+      {
+       "value": "98.1%",
+       "label": "Sale to list price"
+      },
+      {
+       "value": "4.2",
+       "label": "Months of inventory"
+      }
+     ],
+     "disclaimer": "Fictional figures for a design sample. This is not real market data and should not be used for any decision."
+    },
+    {
+     "type": "reviews",
+     "kicker": "Client stories",
+     "title": "In their words",
+     "summary": {
+      "score": "4.9",
+      "text": "from 140 client reviews (sample figures)"
+     },
+     "items": [
+      {
+       "text": "They understood the house before they ever listed it. The photos, the showings, the timing: every detail was considered.",
+       "name": "Helena & Mark S.",
+       "meta": "Sold in Old Oakville"
+      },
+      {
+       "text": "Noor found us a home in Forest Hill that never went public. We moved from London and she made it feel easy.",
+       "name": "Rahul & Anika P.",
+       "meta": "Bought in Forest Hill"
+      },
+      {
+       "text": "Celeste told us honestly what our home was worth, not what we wanted to hear. We sold in eleven days.",
+       "name": "Grace L.",
+       "meta": "Sold in Lorne Park"
+      },
+      {
+       "text": "Julian helped us downsize after thirty years in the same house. Patient, kind and never pushy.",
+       "name": "Peter & Joan M.",
+       "meta": "Bought in Port Credit"
+      },
+      {
+       "text": "Marcus spotted things in the inspection we would have missed. He saved us far more than his fee.",
+       "name": "Daniel K.",
+       "meta": "Bought in King City"
+      },
+      {
+       "text": "Private, discreet and very well organised. Exactly what we needed for a high-profile sale.",
+       "name": "A private seller",
+       "meta": "Sold in Rosedale"
+      }
+     ]
+    },
+    {
+     "type": "ctaBand",
+     "title": "Thinking of selling?",
+     "body": "Start with a private, no-obligation valuation.",
+     "cta": {
+      "label": "Get a valuation",
+      "slug": "valuation"
+     }
+    }
+   ]
+  },
+  {
+   "slug": "neighbourhoods",
+   "label": "Neighbourhoods",
+   "blurb": "Guides to Oakville, Lorne Park, Port Credit, Rosedale, Forest Hill, Lawrence Park and King City.",
+   "sections": [
+    {
+     "type": "pageHero",
+     "image": "skyline",
+     "kicker": "Neighbourhood guides",
+     "title": "Where to live, and why",
+     "body": "Our agents live in these neighbourhoods. Here is what they would tell a friend."
+    },
+    {
+     "type": "areas",
+     "items": [
+      {
+       "id": "old-oakville",
+       "name": "Old Oakville",
+       "kicker": "Oakville",
+       "image": "lake",
+       "body": "Tree-lined streets, heritage homes and the lake at the end of the road. Downtown Oakville's shops and harbour are a short walk from most homes.",
+       "facts": [
+        [
+         "Typical price",
+         "$3.5M – $12M"
+        ],
+        [
+         "To Union Station",
+         "35 min by GO"
+        ],
+        [
+         "Feel",
+         "Lakeside, historic"
+        ]
+       ],
+       "love": "Sunday walks along the waterfront trail, and morning coffee on Lakeshore."
+      },
+      {
+       "id": "lorne-park",
+       "name": "Lorne Park",
+       "kicker": "Mississauga",
+       "image": "ravine",
+       "body": "Big lots, mature trees and a strong sense of community. Families come for the schools and the ravines, and stay for decades.",
+       "facts": [
+        [
+         "Typical price",
+         "$2.8M – $7M"
+        ],
+        [
+         "To Union Station",
+         "30 min by GO"
+        ],
+        [
+         "Feel",
+         "Leafy, family"
+        ]
+       ],
+       "love": "Ravine trails, a quiet village plaza and very good schools (fictional ratings)."
+      },
+      {
+       "id": "port-credit",
+       "name": "Port Credit",
+       "kicker": "Mississauga",
+       "image": "lake-2",
+       "body": "A lively harbour village with cafés, restaurants and boats bobbing in the marina. Townhomes and new builds sit next to century cottages.",
+       "facts": [
+        [
+         "Typical price",
+         "$1.8M – $4.5M"
+        ],
+        [
+         "To Union Station",
+         "25 min by GO"
+        ],
+        [
+         "Feel",
+         "Walkable, lakeside"
+        ]
+       ],
+       "love": "Farmers' market Saturdays and sunsets from the pier."
+      },
+      {
+       "id": "rosedale",
+       "name": "Rosedale",
+       "kicker": "Toronto",
+       "image": "street-1",
+       "body": "Winding streets, grand century homes and ravines on every side, minutes from Yorkville and the subway.",
+       "facts": [
+        [
+         "Typical price",
+         "$4M – $20M"
+        ],
+        [
+         "To downtown",
+         "10 min by subway"
+        ],
+        [
+         "Feel",
+         "Historic, central"
+        ]
+       ],
+       "love": "Ravine walks with the dog, and Yorkville for dinner."
+      },
+      {
+       "id": "forest-hill",
+       "name": "Forest Hill",
+       "kicker": "Toronto",
+       "image": "street-2",
+       "body": "Elegant homes on quiet streets, with some of the city's most sought-after schools and a small, friendly village at its heart.",
+       "facts": [
+        [
+         "Typical price",
+         "$4.5M – $15M"
+        ],
+        [
+         "To downtown",
+         "20 min by subway"
+        ],
+        [
+         "Feel",
+         "Prestigious, quiet"
+        ]
+       ],
+       "love": "The Village shops, and the Beltline Trail on a fall morning."
+      },
+      {
+       "id": "lawrence-park",
+       "name": "Lawrence Park",
+       "kicker": "Toronto",
+       "image": "street-3",
+       "body": "Classic brick homes on gently curving streets, with parks and ravines woven through. A favourite for growing families.",
+       "facts": [
+        [
+         "Typical price",
+         "$3M – $8M"
+        ],
+        [
+         "To downtown",
+         "25 min by subway"
+        ],
+        [
+         "Feel",
+         "Green, family"
+        ]
+       ],
+       "love": "Sledding in the park in winter and walking to school."
+      },
+      {
+       "id": "king-city",
+       "name": "King City & Caledon",
+       "kicker": "Countryside",
+       "image": "king-pool",
+       "body": "Rolling hills, horse farms and estates on acres of land. Space, privacy and starry nights, less than an hour from the city.",
+       "facts": [
+        [
+         "Typical price",
+         "$3M – $15M"
+        ],
+        [
+         "To downtown",
+         "45–60 min by car"
+        ],
+        [
+         "Feel",
+         "Private, rural"
+        ]
+       ],
+       "love": "Country markets, golf courses and trail rides."
+      }
+     ]
+    },
+    {
+     "type": "ctaBand",
+     "title": "Want a tour of the area?",
+     "body": "We will drive you around on a Saturday morning, coffee included.",
+     "cta": {
+      "label": "Book a neighbourhood tour",
+      "slug": "enquire"
+     }
+    }
+   ]
+  },
+  {
+   "slug": "agents",
+   "label": "Agents",
+   "blurb": "Meet the Arrismere team.",
+   "sections": [
+    {
+     "type": "pageHero",
+     "image": "study",
+     "kicker": "Our agents",
+     "title": "The people behind every listing",
+     "body": "Five agents, each with a focus. You will work with one person from first call to closing."
+    },
+    {
+     "type": "team",
+     "cols": 3,
+     "people": [
+      {
+       "name": "Celeste Arden",
+       "role": "Founder · Broker of record",
+       "image": "agent-1",
+       "bio": "Twenty years selling homes between the lake and the Oak Ridges Moraine. Celeste still walks every listing herself before it goes live.",
+       "tags": [
+        "Old Oakville",
+        "Lorne Park",
+        "Estate sales"
+       ],
+       "contact": "(905) 555-0171 · celeste@arrismere.example.com"
+      },
+      {
+       "name": "Marcus Hale",
+       "role": "Sales representative",
+       "image": "agent-2",
+       "bio": "A former architect who can tell you why a room feels right. Marcus handles most of our modern and custom-built homes.",
+       "tags": [
+        "Modern homes",
+        "New builds",
+        "King City"
+       ],
+       "contact": "(905) 555-0172 · marcus@arrismere.example.com"
+      },
+      {
+       "name": "Noor Valente",
+       "role": "Sales representative",
+       "image": "agent-3",
+       "bio": "Calm, direct and very good at negotiating. Noor works with buyers relocating to Toronto's central neighbourhoods.",
+       "tags": [
+        "Forest Hill",
+        "Rosedale",
+        "Relocation"
+       ],
+       "contact": "(416) 555-0173 · noor@arrismere.example.com"
+      },
+      {
+       "name": "Julian Okoro",
+       "role": "Sales representative",
+       "image": "agent-4",
+       "bio": "Grew up in Port Credit and knows every street by the water. Julian helps first-time luxury buyers and downsizers.",
+       "tags": [
+        "Port Credit",
+        "Townhomes",
+        "Downsizing"
+       ],
+       "contact": "(905) 555-0174 · julian@arrismere.example.com"
+      },
+      {
+       "name": "Elliot Vance",
+       "role": "Buyer specialist",
+       "image": "agent-5",
+       "bio": "Elliot finds the homes that never hit the open market, and gets you in the door first.",
+       "tags": [
+        "Off-market homes",
+        "Lawrence Park",
+        "Buyers"
+       ],
+       "contact": "(416) 555-0175 · elliot@arrismere.example.com"
+      }
+     ]
+    },
+    {
+     "type": "split",
+     "image": "lounge",
+     "title": "How we work",
+     "body": [
+      "We cap each agent at a small number of listings at a time, so they can be at every showing and answer every call. Our team meets every Monday to share buyer interest, which is how many of our homes sell before they go public."
+     ],
+     "bullets": [
+      "One agent from start to finish",
+      "Shared buyer network across the team",
+      "Licensed and insured (fictional)"
+     ]
+    },
+    {
+     "type": "reviews",
+     "kicker": "Client stories",
+     "title": "In their words",
+     "summary": {
+      "score": "4.9",
+      "text": "from 140 client reviews (sample figures)"
+     },
+     "items": [
+      {
+       "text": "They understood the house before they ever listed it. The photos, the showings, the timing: every detail was considered.",
+       "name": "Helena & Mark S.",
+       "meta": "Sold in Old Oakville"
+      },
+      {
+       "text": "Noor found us a home in Forest Hill that never went public. We moved from London and she made it feel easy.",
+       "name": "Rahul & Anika P.",
+       "meta": "Bought in Forest Hill"
+      },
+      {
+       "text": "Celeste told us honestly what our home was worth, not what we wanted to hear. We sold in eleven days.",
+       "name": "Grace L.",
+       "meta": "Sold in Lorne Park"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "services",
+   "label": "Buy & Sell",
+   "blurb": "How Arrismere helps buyers and sellers.",
+   "sections": [
+    {
+     "type": "pageHero",
+     "image": "kit-1",
+     "kicker": "Buying & selling",
+     "title": "A calmer way to move",
+     "body": "Whether you are buying, selling or doing both, here is what working with us looks like."
+    },
+    {
+     "type": "columns",
+     "items": [
+      {
+       "title": "For sellers",
+       "image": "liv-1",
+       "body": "We price carefully, present beautifully and negotiate hard.",
+       "list": [
+        "Private valuation and pricing plan",
+        "Staging advice and trusted trades",
+        "Architectural photography, film and print",
+        "Private preview for qualified buyers",
+        "Weekly showing feedback",
+        "Negotiation and closing support"
+       ]
+      },
+      {
+       "title": "For buyers",
+       "image": "kit-3",
+       "body": "We find the right home, including the ones that never hit the market.",
+       "list": [
+        "A clear brief of what you need",
+        "Off-market and pre-launch access",
+        "Neighbourhood tours",
+        "Inspection and offer strategy",
+        "Mortgage and legal introductions",
+        "Help right through moving day"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "steps",
+     "kicker": "Selling, step by step",
+     "title": "From first call to sold",
+     "items": [
+      {
+       "title": "Valuation",
+       "time": "Week 1",
+       "body": "We visit, look at recent sales and give you an honest range."
+      },
+      {
+       "title": "Preparation",
+       "time": "Weeks 2–3",
+       "body": "Small repairs, styling and a deep clean. We book the trades."
+      },
+      {
+       "title": "Presentation",
+       "time": "Week 4",
+       "body": "Photography, film, floor plans and a printed book."
+      },
+      {
+       "title": "Private preview",
+       "time": "Week 5",
+       "body": "Our buyer network sees it first, quietly."
+      },
+      {
+       "title": "Launch & showings",
+       "time": "Weeks 5–7",
+       "body": "Public launch, private showings and honest feedback every week."
+      },
+      {
+       "title": "Offers & closing",
+       "time": "Weeks 7–12",
+       "body": "We negotiate, manage conditions and stay with you to closing day."
+      }
+     ]
+    },
+    {
+     "type": "faq",
+     "title": "Common questions",
+     "items": [
+      {
+       "q": "How do you price a home?",
+       "a": "We look at recent comparable sales, the current competition and what makes your home different, then give you a range and a recommended list price."
+      },
+      {
+       "q": "Can I sell privately, without a public listing?",
+       "a": "Yes. Many of our sellers prefer a private sale to our buyer network first. We will talk through the pros and cons."
+      },
+      {
+       "q": "Do you help with buying and selling at the same time?",
+       "a": "All the time. We plan the timing so you are not carrying two homes, or left without one."
+      },
+      {
+       "q": "What does it cost?",
+       "a": "Our commission is agreed upfront and in writing, with no surprise fees. Ask us for a sample agreement."
+      }
+     ]
+    },
+    {
+     "type": "ctaBand",
+     "title": "Start with a conversation.",
+     "body": "No pressure, no obligation.",
+     "cta": {
+      "label": "Get a valuation",
+      "slug": "valuation"
+     },
+     "cta2": {
+      "label": "Book a showing",
+      "slug": "enquire"
+     }
+    }
+   ]
+  },
+  {
+   "slug": "valuation",
+   "label": "Valuation",
+   "blurb": "Request a private home valuation.",
+   "sections": [
+    {
+     "type": "pageHero",
+     "image": "lp-ext",
+     "kicker": "Home valuation",
+     "title": "Know what your home is worth",
+     "body": "A private, no-obligation valuation from an agent who knows your street."
+    },
+    {
+     "type": "form",
+     "id": "valuation",
+     "kicker": "Home valuation",
+     "title": "What is your home worth today?",
+     "body": "Tell us a little about your home. One of our agents will prepare a private valuation, usually within two business days, with no obligation to list.",
+     "side": [
+      "Based on recent comparable sales",
+      "Prepared by a local agent, not an algorithm",
+      "Completely private: we never share your details"
+     ],
+     "image": "liv-3",
+     "submit": "Request my valuation",
+     "toast": "Thank you! This is a sample site, so nothing was sent. On a real site, an Arrismere agent would be in touch.",
+     "fields": [
+      {
+       "name": "name",
+       "label": "Your name",
+       "required": true
+      },
+      {
+       "name": "email",
+       "label": "Email",
+       "type": "email",
+       "required": true
+      },
+      {
+       "name": "phone",
+       "label": "Phone",
+       "type": "tel",
+       "placeholder": "(905) 555-0100"
+      },
+      {
+       "name": "area",
+       "label": "Neighbourhood",
+       "type": "select",
+       "required": true,
+       "options": [
+        "Old Oakville",
+        "Lorne Park",
+        "Port Credit",
+        "Mineola",
+        "Rosedale",
+        "Forest Hill",
+        "Lawrence Park",
+        "King City",
+        "Caledon",
+        "Other"
+       ]
+      },
+      {
+       "name": "street",
+       "label": "Street address",
+       "full": true,
+       "placeholder": "We only use this to prepare your valuation"
+      },
+      {
+       "name": "type",
+       "label": "Home type",
+       "type": "select",
+       "options": [
+        "Detached",
+        "Semi-detached",
+        "Townhome",
+        "Estate / acreage",
+        "Condo"
+       ]
+      },
+      {
+       "name": "beds",
+       "label": "Bedrooms",
+       "type": "select",
+       "options": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "6+"
+       ]
+      },
+      {
+       "name": "timing",
+       "label": "Thinking of selling…",
+       "type": "chips",
+       "full": true,
+       "options": [
+        "Within 3 months",
+        "3–6 months",
+        "6–12 months",
+        "Just curious"
+       ]
+      },
+      {
+       "name": "notes",
+       "label": "Recent renovations or special features",
+       "type": "textarea",
+       "rows": 3,
+       "full": true
+      }
+     ]
+    },
+    {
+     "type": "stats",
+     "kicker": "Market snapshot",
+     "title": "What the market is doing",
+     "items": [
+      {
+       "value": "$4.9M",
+       "label": "Median sale price",
+       "note": "Homes over $2.5M"
+      },
+      {
+       "value": "23",
+       "label": "Average days on market"
+      },
+      {
+       "value": "98.1%",
+       "label": "Sale to list price"
+      },
+      {
+       "value": "4.2",
+       "label": "Months of inventory"
+      }
+     ],
+     "disclaimer": "Fictional figures for a design sample. This is not real market data and should not be used for any decision."
+    }
+   ]
+  },
+  {
+   "slug": "enquire",
+   "label": "Contact",
+   "blurb": "Book a private showing or contact Arrismere.",
+   "sections": [
+    {
+     "type": "pageHero",
+     "kicker": "Contact",
+     "title": "Book a private showing",
+     "body": "Or just say hello. We reply the same day, seven days a week."
+    },
+    {
+     "type": "form",
+     "id": "showing",
+     "kicker": "Private showing",
+     "title": "See it in person, privately",
+     "body": "Tell us which home caught your eye and when suits you. An agent will confirm a time, usually the same day.",
+     "side": [
+      "Showings seven days a week",
+      "Virtual walk-throughs for out-of-town buyers",
+      "Pre-approval help if you need it"
+     ],
+     "image": "oak-ext-2",
+     "submit": "Request a private showing",
+     "toast": "Thank you! This is a sample site, so nothing was sent. On a real site, an Arrismere agent would confirm your showing.",
+     "fields": [
+      {
+       "name": "home",
+       "label": "Which home?",
+       "type": "select",
+       "required": true,
+       "full": true,
+       "options": [
+        "The Harbourlight House · Old Oakville",
+        "Aldermoor Estate · King City",
+        "The Kestrel Residence · Forest Hill",
+        "Hawthorn Hall · Rosedale",
+        "The Limestone House · Lorne Park",
+        "Millbrook House · Caledon",
+        "The Lantern Townhome · Port Credit",
+        "The Briarwood House · Lawrence Park",
+        "Not sure yet, help me find one"
+       ]
+      },
+      {
+       "name": "name",
+       "label": "Your name",
+       "required": true
+      },
+      {
+       "name": "email",
+       "label": "Email",
+       "type": "email",
+       "required": true
+      },
+      {
+       "name": "phone",
+       "label": "Phone",
+       "type": "tel"
+      },
+      {
+       "name": "date",
+       "label": "Preferred date",
+       "type": "date"
+      },
+      {
+       "name": "mode",
+       "label": "Showing type",
+       "type": "chips",
+       "full": true,
+       "options": [
+        "In person",
+        "Video walk-through",
+        "Open house"
+       ]
+      },
+      {
+       "name": "notes",
+       "label": "Anything we should know?",
+       "type": "textarea",
+       "rows": 3,
+       "full": true
+      }
+     ]
+    },
+    {
+     "type": "visit",
+     "kicker": "Our office",
+     "title": "Visit us in Oakville",
+     "mapLabel": "Arrismere · 200 Harbourlight Lane",
+     "address": [
+      "200 Harbourlight Lane, Suite 2",
+      "Oakville, ON"
+     ],
+     "hours": [
+      [
+       "Monday – Friday",
+       "9:00 am – 7:00 pm"
+      ],
+      [
+       "Saturday",
+       "10:00 am – 5:00 pm"
+      ],
+      [
+       "Sunday",
+       "Showings by appointment"
+      ]
+     ],
+     "contact": [
+      "(905) 555-0168",
+      "hello@arrismere.example.com"
+     ],
+     "notes": [
+      "Free parking behind the building.",
+      "Five-minute walk from the harbour."
+     ]
+    }
+   ]
   }
+ ],
+ "hero": {
+  "poster": "hero/poster.webp",
+  "desktop": {
+   "dir": "hero/d",
+   "count": 96
+  },
+  "mobile": {
+   "dir": "hero/m",
+   "count": 96
+  },
+  "scrollHeight": "440vh",
+  "beats": [
+   {
+    "from": 0.0,
+    "to": 0.22,
+    "pos": "top",
+    "kicker": "Arrismere Realty · West GTA",
+    "text": "Come home at golden hour."
+   },
+   {
+    "from": 0.36,
+    "to": 0.58,
+    "pos": "left",
+    "text": "The first look matters most."
+   },
+   {
+    "from": 0.74,
+    "to": 1.0,
+    "pos": "bottom",
+    "text": "Modern homes, shown with care.",
+    "sub": "A short list of contemporary houses in Mississauga and Oakville, each one shown in private."
+   }
+  ]
+ },
+ "home": {
+  "sections": [
+   {
+    "type": "strip",
+    "items": [
+     "Oakville",
+     "Lorne Park",
+     "Port Credit",
+     "Rosedale",
+     "Forest Hill",
+     "Lawrence Park",
+     "King City"
+    ]
+   },
+   {
+    "type": "intro",
+    "kicker": "The brokerage",
+    "title": "We list fewer homes, so each one gets our full attention.",
+    "body": "From the walk up the path to the first step inside, we plan every showing around how a home feels, not just its square footage."
+   },
+   {
+    "type": "listings",
+    "kicker": "Featured residences",
+    "title": "On the market now",
+    "limit": 6,
+    "cta": {
+     "label": "View all residences",
+     "slug": "residences"
+    }
+   },
+   {
+    "type": "split",
+    "image": "liv-night",
+    "kicker": "Selling with us",
+    "title": "Your home, presented like it deserves",
+    "body": [
+     "Architectural photography, film and a printed book for every listing. Private previews for qualified buyers before the public launch. And one agent who answers the phone, every time."
+    ],
+    "bullets": [
+     "Professional staging advice included",
+     "Private and off-market options",
+     "Weekly reports with real feedback"
+    ],
+    "cta": {
+     "label": "Buying & selling",
+     "slug": "services"
+    }
+   },
+   {
+    "type": "stats",
+    "kicker": "Market snapshot · Q4 2026",
+    "title": "Luxury homes across the west GTA",
+    "items": [
+     {
+      "value": "$4.9M",
+      "label": "Median sale price",
+      "note": "Homes over $2.5M"
+     },
+     {
+      "value": "23",
+      "label": "Average days on market"
+     },
+     {
+      "value": "98.1%",
+      "label": "Sale to list price"
+     },
+     {
+      "value": "4.2",
+      "label": "Months of inventory"
+     }
+    ],
+    "disclaimer": "Fictional figures for a design sample. This is not real market data and should not be used for any decision."
+   },
+   {
+    "type": "cards",
+    "kicker": "Neighbourhood guides",
+    "title": "Know where you are moving",
+    "cols": 3,
+    "items": [
+     {
+      "image": "lake",
+      "meta": "Oakville",
+      "title": "Old Oakville",
+      "body": "Heritage streets, the harbour and the lake at the end of the road.",
+      "link": {
+       "label": "Read the guide",
+       "slug": "neighbourhoods"
+      }
+     },
+     {
+      "image": "street-1",
+      "meta": "Toronto",
+      "title": "Rosedale",
+      "body": "Century homes and ravines, minutes from Yorkville.",
+      "link": {
+       "label": "Read the guide",
+       "slug": "neighbourhoods"
+      }
+     },
+     {
+      "image": "king-pool",
+      "meta": "Countryside",
+      "title": "King City",
+      "body": "Estates on acres, under an hour from downtown.",
+      "link": {
+       "label": "Read the guide",
+       "slug": "neighbourhoods"
+      }
+     }
+    ]
+   },
+   {
+    "type": "reviews",
+    "kicker": "Client stories",
+    "title": "In their words",
+    "summary": {
+     "score": "4.9",
+     "text": "from 140 client reviews (sample figures)"
+    },
+    "items": [
+     {
+      "text": "They understood the house before they ever listed it. The photos, the showings, the timing: every detail was considered.",
+      "name": "Helena & Mark S.",
+      "meta": "Sold in Old Oakville"
+     },
+     {
+      "text": "Noor found us a home in Forest Hill that never went public. We moved from London and she made it feel easy.",
+      "name": "Rahul & Anika P.",
+      "meta": "Bought in Forest Hill"
+     },
+     {
+      "text": "Celeste told us honestly what our home was worth, not what we wanted to hear. We sold in eleven days.",
+      "name": "Grace L.",
+      "meta": "Sold in Lorne Park"
+     }
+    ]
+   },
+   {
+    "type": "team",
+    "kicker": "Our agents",
+    "title": "Small team, every listing personal",
+    "cols": 4,
+    "people": [
+     {
+      "name": "Celeste Arden",
+      "role": "Founder · Broker of record",
+      "image": "agent-1",
+      "bio": "Twenty years selling homes between the lake and the Oak Ridges Moraine. Celeste still walks every listing herself before it goes live.",
+      "tags": [
+       "Old Oakville",
+       "Lorne Park",
+       "Estate sales"
+      ],
+      "contact": "(905) 555-0171 · celeste@arrismere.example.com"
+     },
+     {
+      "name": "Marcus Hale",
+      "role": "Sales representative",
+      "image": "agent-2",
+      "bio": "A former architect who can tell you why a room feels right. Marcus handles most of our modern and custom-built homes.",
+      "tags": [
+       "Modern homes",
+       "New builds",
+       "King City"
+      ],
+      "contact": "(905) 555-0172 · marcus@arrismere.example.com"
+     },
+     {
+      "name": "Noor Valente",
+      "role": "Sales representative",
+      "image": "agent-3",
+      "bio": "Calm, direct and very good at negotiating. Noor works with buyers relocating to Toronto's central neighbourhoods.",
+      "tags": [
+       "Forest Hill",
+       "Rosedale",
+       "Relocation"
+      ],
+      "contact": "(416) 555-0173 · noor@arrismere.example.com"
+     },
+     {
+      "name": "Julian Okoro",
+      "role": "Sales representative",
+      "image": "agent-4",
+      "bio": "Grew up in Port Credit and knows every street by the water. Julian helps first-time luxury buyers and downsizers.",
+      "tags": [
+       "Port Credit",
+       "Townhomes",
+       "Downsizing"
+      ],
+      "contact": "(905) 555-0174 · julian@arrismere.example.com"
+     }
+    ]
+   },
+   {
+    "type": "ctaBand",
+    "image": "pool-night",
+    "title": "See it in person, privately.",
+    "body": "Tell us which home caught your eye and when suits you. We will handle the rest.",
+    "cta2": {
+     "label": "Free home valuation",
+     "slug": "valuation"
+    }
+   }
+  ]
+ },
+ "footer": {
+  "line": "A fictional boutique brokerage. Every listing, price and person on this site is made up.",
+  "phone": "(905) 555-0168",
+  "email": "hello@arrismere.example.com",
+  "address": [
+   "200 Harbourlight Lane, Suite 2",
+   "Oakville, ON"
+  ],
+  "hours": [
+   "Mon–Sat 9–7",
+   "Showings by appointment"
+  ]
+ },
+ "listingsPage": "residences",
+ "agents": [
+  {
+   "name": "Celeste Arden",
+   "role": "Founder · Broker of record",
+   "image": "agent-1",
+   "bio": "Twenty years selling homes between the lake and the Oak Ridges Moraine. Celeste still walks every listing herself before it goes live.",
+   "tags": [
+    "Old Oakville",
+    "Lorne Park",
+    "Estate sales"
+   ],
+   "phone": "(905) 555-0171",
+   "email": "celeste@arrismere.example.com",
+   "contact": "(905) 555-0171 · celeste@arrismere.example.com"
+  },
+  {
+   "name": "Marcus Hale",
+   "role": "Sales representative",
+   "image": "agent-2",
+   "bio": "A former architect who can tell you why a room feels right. Marcus handles most of our modern and custom-built homes.",
+   "tags": [
+    "Modern homes",
+    "New builds",
+    "King City"
+   ],
+   "phone": "(905) 555-0172",
+   "email": "marcus@arrismere.example.com",
+   "contact": "(905) 555-0172 · marcus@arrismere.example.com"
+  },
+  {
+   "name": "Noor Valente",
+   "role": "Sales representative",
+   "image": "agent-3",
+   "bio": "Calm, direct and very good at negotiating. Noor works with buyers relocating to Toronto's central neighbourhoods.",
+   "tags": [
+    "Forest Hill",
+    "Rosedale",
+    "Relocation"
+   ],
+   "phone": "(416) 555-0173",
+   "email": "noor@arrismere.example.com",
+   "contact": "(416) 555-0173 · noor@arrismere.example.com"
+  },
+  {
+   "name": "Julian Okoro",
+   "role": "Sales representative",
+   "image": "agent-4",
+   "bio": "Grew up in Port Credit and knows every street by the water. Julian helps first-time luxury buyers and downsizers.",
+   "tags": [
+    "Port Credit",
+    "Townhomes",
+    "Downsizing"
+   ],
+   "phone": "(905) 555-0174",
+   "email": "julian@arrismere.example.com",
+   "contact": "(905) 555-0174 · julian@arrismere.example.com"
+  },
+  {
+   "name": "Elliot Vance",
+   "role": "Buyer specialist",
+   "image": "agent-5",
+   "bio": "Elliot finds the homes that never hit the open market, and gets you in the door first.",
+   "tags": [
+    "Off-market homes",
+    "Lawrence Park",
+    "Buyers"
+   ],
+   "phone": "(416) 555-0175",
+   "email": "elliot@arrismere.example.com",
+   "contact": "(416) 555-0175 · elliot@arrismere.example.com"
+  }
+ ],
+ "listings": [
+  {
+   "slug": "harbourlight-house",
+   "title": "The Harbourlight House",
+   "area": "Old Oakville",
+   "address": "14 Wrenfield Crescent, Oakville (fictional address)",
+   "price": 6450000,
+   "beds": 5,
+   "baths": 6,
+   "sqft": 6180,
+   "lot": "92 × 180 ft",
+   "built": "2019",
+   "parking": "3-car garage, heated drive",
+   "taxes": "$28,400 / yr",
+   "agent": "Celeste Arden",
+   "images": [
+    "oak-ext",
+    "oak-ext-2",
+    "liv-1",
+    "kit-1",
+    "dining-1",
+    "bed-1",
+    "bath-1",
+    "oak-ext-3"
+   ],
+   "headline": "Five minutes to the lake, a world away from the street.",
+   "description": [
+    "Set back behind a row of mature lindens on one of Old Oakville's quietest crescents, the Harbourlight House pairs warm limestone with wide black-framed glass. The main floor flows from a double-height living room to a chef's kitchen and out to a south-facing garden.",
+    "Upstairs, five bedrooms each have their own bath, and the primary suite looks over the treetops toward the lake. The lower level has a wine room, gym and a home theatre with space for twelve."
+   ],
+   "features": [
+    "Double-height living room with gas fireplace",
+    "Custom walnut kitchen with two islands",
+    "Butler's pantry and walk-in cold room",
+    "Primary suite with dressing room and spa bath",
+    "Climate-controlled wine room for 600 bottles",
+    "Heated garage and snow-melt driveway",
+    "Walk to the lakefront and downtown Oakville",
+    "Whole-home audio and smart lighting"
+   ],
+   "rooms": [
+    [
+     "Living room",
+     "Double height, gas fireplace, garden walk-out"
+    ],
+    [
+     "Kitchen",
+     "Two islands, panelled appliances, breakfast nook"
+    ],
+    [
+     "Dining room",
+     "Seats 12, wet bar"
+    ],
+    [
+     "Primary suite",
+     "Dressing room, six-piece bath, balcony"
+    ],
+    [
+     "Bedrooms 2–5",
+     "Each with ensuite and walk-in closet"
+    ],
+    [
+     "Lower level",
+     "Theatre, gym, wine room, guest suite"
+    ]
+   ],
+   "status": "For sale"
+  },
+  {
+   "slug": "aldermoor-estate",
+   "title": "Aldermoor Estate",
+   "area": "King City",
+   "address": "88 Quarry Hollow Road, King City (fictional address)",
+   "price": 7900000,
+   "beds": 6,
+   "baths": 8,
+   "sqft": 8400,
+   "lot": "4.2 acres",
+   "built": "2016",
+   "parking": "4-car garage plus motor court",
+   "taxes": "$31,900 / yr",
+   "agent": "Marcus Hale",
+   "images": [
+    "king-ext",
+    "king-pool",
+    "liv-2",
+    "kit-2",
+    "study",
+    "bed-2",
+    "bath-2",
+    "patio"
+   ],
+   "headline": "Four acres of quiet, thirty minutes from the city.",
+   "description": [
+    "At the end of a long, tree-lined drive, Aldermoor sits on four rolling acres with a pool terrace, pond and views across the King countryside. Inside, rooms are generous but never cold: oak floors, plaster walls and fireplaces in every gathering space.",
+    "A separate guest wing over the garage is ideal for family or a live-in caregiver."
+   ],
+   "features": [
+    "Saltwater pool and cabana",
+    "Separate two-bedroom guest wing",
+    "Library with floor-to-ceiling shelves",
+    "Mudroom with dog-wash station",
+    "Geothermal heating and cooling",
+    "Generator backup for the whole house",
+    "Stocked pond and walking trails",
+    "Minutes to private schools and golf"
+   ],
+   "rooms": [
+    [
+     "Great room",
+     "Stone fireplace, 22 ft ceilings"
+    ],
+    [
+     "Kitchen",
+     "Large island, scullery, breakfast room"
+    ],
+    [
+     "Library",
+     "Panelled oak, garden views"
+    ],
+    [
+     "Primary suite",
+     "Main-floor wing, two walk-ins"
+    ],
+    [
+     "Bedrooms 2–6",
+     "Four upstairs, two in guest wing"
+    ],
+    [
+     "Outdoors",
+     "Pool, cabana, pond, four-car garage"
+    ]
+   ],
+   "status": "New"
+  },
+  {
+   "slug": "kestrel-residence",
+   "title": "The Kestrel Residence",
+   "area": "Forest Hill",
+   "address": "41 Ashgrove Gardens, Toronto (fictional address)",
+   "price": 8750000,
+   "beds": 5,
+   "baths": 7,
+   "sqft": 6900,
+   "lot": "60 × 150 ft",
+   "built": "2021",
+   "parking": "2-car garage, private drive",
+   "taxes": "$34,200 / yr",
+   "agent": "Noor Valente",
+   "images": [
+    "fh-ext",
+    "liv-night",
+    "kit-3",
+    "dining-2",
+    "stairs",
+    "bed-3",
+    "bath-3"
+   ],
+   "headline": "A modern home that glows after dark.",
+   "description": [
+    "On a leafy Forest Hill street, the Kestrel Residence is a crisp, modern home finished in stone, oak and bronze. A floating staircase anchors the main floor, and the kitchen opens to a sunny rear garden with a covered loggia.",
+    "Five bedrooms upstairs include a primary suite with a sitting room and a bath clad in honed marble."
+   ],
+   "features": [
+    "Floating oak and steel staircase",
+    "Elevator to all four levels",
+    "Covered loggia with outdoor kitchen",
+    "Primary suite with sitting room",
+    "Lower-level nanny suite",
+    "Heated floors throughout",
+    "Walk to Forest Hill Village shops",
+    "Steps to top-rated schools (fictional)"
+   ],
+   "rooms": [
+    [
+     "Living room",
+     "Linear fireplace, 11 ft ceilings"
+    ],
+    [
+     "Kitchen",
+     "Marble island, chef's pantry"
+    ],
+    [
+     "Family room",
+     "Opens to loggia"
+    ],
+    [
+     "Primary suite",
+     "Sitting room, two closets, marble bath"
+    ],
+    [
+     "Bedrooms 2–5",
+     "Ensuites throughout"
+    ],
+    [
+     "Lower level",
+     "Nanny suite, gym, media room"
+    ]
+   ],
+   "status": "For sale"
+  },
+  {
+   "slug": "hawthorn-hall",
+   "title": "Hawthorn Hall",
+   "area": "Rosedale",
+   "address": "9 Linden Chase, Toronto (fictional address)",
+   "price": 9250000,
+   "beds": 6,
+   "baths": 6,
+   "sqft": 7200,
+   "lot": "75 × 165 ft",
+   "built": "1912, renovated 2022",
+   "parking": "Detached 2-car garage",
+   "taxes": "$36,800 / yr",
+   "agent": "Noor Valente",
+   "images": [
+    "ros-ext",
+    "lounge",
+    "study-2",
+    "dining-3",
+    "kit-4",
+    "bed-4",
+    "bath-4"
+   ],
+   "headline": "A century home, carefully brought into this one.",
+   "description": [
+    "Hawthorn Hall is a 1912 Georgian-revival home on a quiet Rosedale crescent, restored over two years with a light touch. Original plaster mouldings, leaded glass and a sweeping staircase sit alongside a new kitchen and modern systems.",
+    "The rear garden backs onto a ravine, so the view from the dining room is all trees."
+   ],
+   "features": [
+    "Restored original mouldings and leaded glass",
+    "Panelled study with fireplace",
+    "New kitchen with heated stone floors",
+    "Ravine-backed rear garden",
+    "Third-floor guest suite",
+    "All-new wiring, plumbing and HVAC",
+    "Walk to the subway and Yorkville",
+    "Coach-house style garage"
+   ],
+   "rooms": [
+    [
+     "Drawing room",
+     "Original fireplace, bay window"
+    ],
+    [
+     "Study",
+     "Panelled walls, built-in shelves"
+    ],
+    [
+     "Dining room",
+     "Ravine views, seats 14"
+    ],
+    [
+     "Kitchen",
+     "Family room and breakfast area"
+    ],
+    [
+     "Primary suite",
+     "Two dressing rooms, soaking tub"
+    ],
+    [
+     "Third floor",
+     "Guest suite and studio"
+    ]
+   ],
+   "status": "For sale"
+  },
+  {
+   "slug": "limestone-house",
+   "title": "The Limestone House",
+   "area": "Lorne Park",
+   "address": "27 Saltmarsh Lane, Mississauga (fictional address)",
+   "price": 4850000,
+   "beds": 5,
+   "baths": 5,
+   "sqft": 5400,
+   "lot": "100 × 210 ft",
+   "built": "2018",
+   "parking": "3-car garage",
+   "taxes": "$21,600 / yr",
+   "agent": "Celeste Arden",
+   "images": [
+    "lp-ext",
+    "liv-3",
+    "kit-5",
+    "dining-1",
+    "bed-1",
+    "bath-5",
+    "terrace"
+   ],
+   "headline": "Sand limestone, a walnut door and a living room that glows at dusk.",
+   "description": [
+    "On a deep, private Lorne Park lot, the Limestone House is all clean lines and warm materials. A walnut pivot door opens to a double-height living room, with a kitchen and family room running along the back of the house.",
+    "The rear terrace looks over a lawn bordered by old maples, with room for a pool."
+   ],
+   "features": [
+    "Walnut pivot front door",
+    "Double-height living room",
+    "Kitchen with walk-in pantry",
+    "Main-floor office",
+    "Covered rear terrace with fireplace",
+    "Room for a pool",
+    "Lorne Park school district (fictional)",
+    "Ten minutes to the lake"
+   ],
+   "rooms": [
+    [
+     "Living room",
+     "Double height, limestone fireplace"
+    ],
+    [
+     "Kitchen",
+     "Large island, walk-in pantry"
+    ],
+    [
+     "Office",
+     "Main floor, garden view"
+    ],
+    [
+     "Primary suite",
+     "Vaulted ceiling, walk-in, spa bath"
+    ],
+    [
+     "Bedrooms 2–5",
+     "Two Jack-and-Jill baths"
+    ],
+    [
+     "Outdoors",
+     "Covered terrace, deep lawn"
+    ]
+   ],
+   "status": "For sale"
+  },
+  {
+   "slug": "millbrook-house",
+   "title": "Millbrook House",
+   "area": "Caledon",
+   "address": "1150 Cedar Rise Line, Caledon (fictional address)",
+   "price": 3995000,
+   "beds": 4,
+   "baths": 4,
+   "sqft": 4600,
+   "lot": "10 acres",
+   "built": "2012",
+   "parking": "Detached 3-car garage and barn",
+   "taxes": "$14,800 / yr",
+   "agent": "Marcus Hale",
+   "images": [
+    "cal-ext",
+    "liv-4",
+    "kit-2",
+    "moody",
+    "bed-2",
+    "patio-2"
+   ],
+   "headline": "A modern country house on ten acres, with a pool that faces the sunset.",
+   "description": [
+    "Millbrook is a crisp, modern house on ten acres of meadow and woodland in the Caledon hills. Walls of glass open the main floor to a pool terrace, and every room looks out over open country.",
+    "A converted bank barn at the edge of the property offers space for a studio, gym or horses."
+   ],
+   "features": [
+    "Pool terrace with outdoor fireplace",
+    "Kitchen with wood-fired oven",
+    "Converted bank barn",
+    "Spring-fed pond",
+    "Trails through private woodland",
+    "Fibre internet",
+    "Twelve minutes to Caledon village",
+    "Fifty minutes to downtown Toronto"
+   ],
+   "rooms": [
+    [
+     "Living room",
+     "Stone fireplace, beamed ceiling"
+    ],
+    [
+     "Kitchen",
+     "Wood-fired oven, long island, pantry"
+    ],
+    [
+     "Den",
+     "Built-ins, pond view"
+    ],
+    [
+     "Primary suite",
+     "Vaulted ceiling, private balcony"
+    ],
+    [
+     "Bedrooms 2–4",
+     "Shared baths"
+    ],
+    [
+     "Outbuildings",
+     "Bank barn, garden shed"
+    ]
+   ],
+   "status": "For sale"
+  },
+  {
+   "slug": "lantern-townhome",
+   "title": "The Lantern Townhome",
+   "area": "Port Credit",
+   "address": "6 Pierhead Mews, Mississauga (fictional address)",
+   "price": 2780000,
+   "beds": 3,
+   "baths": 4,
+   "sqft": 3150,
+   "lot": "Freehold townhome",
+   "built": "2023",
+   "parking": "2-car garage",
+   "taxes": "$11,900 / yr",
+   "agent": "Julian Okoro",
+   "images": [
+    "pc-ext",
+    "liv-5",
+    "kit-4",
+    "lamp",
+    "bed-3",
+    "bath-1",
+    "patio"
+   ],
+   "headline": "Lock-and-leave living, a short walk from the harbour.",
+   "description": [
+    "The Lantern is an end-unit freehold townhome in a small enclave of eight, steps from Port Credit's harbour, cafés and GO station. Four levels are joined by an elevator, with a rooftop terrace that catches the sunset over the lake.",
+    "Ideal for downsizers who want space without the upkeep."
+   ],
+   "features": [
+    "Private elevator to all levels",
+    "Rooftop terrace with lake views",
+    "End unit with extra windows",
+    "Two-car garage with EV charger",
+    "Walk to the harbour and GO train",
+    "Low monthly common fee (sample)",
+    "Heated bathroom floors",
+    "Built-in storage throughout"
+   ],
+   "rooms": [
+    [
+     "Living room",
+     "Gas fireplace, Juliet balcony"
+    ],
+    [
+     "Kitchen",
+     "Quartz island, panelled appliances"
+    ],
+    [
+     "Primary suite",
+     "Full floor, walk-in, spa bath"
+    ],
+    [
+     "Bedrooms 2–3",
+     "Shared bath, one used as office"
+    ],
+    [
+     "Rooftop",
+     "Terrace with gas line and planters"
+    ],
+    [
+     "Garage",
+     "Two cars, EV charger, storage"
+    ]
+   ],
+   "status": "Open house Sat"
+  },
+  {
+   "slug": "briarwood-house",
+   "title": "The Briarwood House",
+   "area": "Lawrence Park",
+   "address": "63 Briarwood Rise, Toronto (fictional address)",
+   "price": 5600000,
+   "beds": 5,
+   "baths": 6,
+   "sqft": 5250,
+   "lot": "55 × 140 ft",
+   "built": "2020",
+   "parking": "Built-in 2-car garage",
+   "taxes": "$24,700 / yr",
+   "agent": "Elliot Vance",
+   "images": [
+    "law-ext",
+    "dining-1",
+    "kit-3",
+    "study",
+    "bed-4",
+    "bath-2",
+    "pool-night"
+   ],
+   "headline": "Classic outside, easy-going inside, with a pool for summer nights.",
+   "description": [
+    "Behind a traditional brick front on a quiet Lawrence Park street, the Briarwood House is open, bright and made for family life. The kitchen and family room open to a garden with a heated pool and cabana.",
+    "Five bedrooms upstairs, plus a finished lower level with a playroom and guest suite."
+   ],
+   "features": [
+    "Heated pool and cabana",
+    "Open kitchen and family room",
+    "Main-floor office with built-ins",
+    "Mudroom with lockers",
+    "Finished lower level with playroom",
+    "Walk to parks and the ravine trails",
+    "Near top-rated schools (fictional)",
+    "Built-in two-car garage"
+   ],
+   "rooms": [
+    [
+     "Living room",
+     "Gas fireplace, front bay window"
+    ],
+    [
+     "Kitchen",
+     "Island seating for six"
+    ],
+    [
+     "Family room",
+     "Opens to pool deck"
+    ],
+    [
+     "Primary suite",
+     "Walk-in, five-piece bath"
+    ],
+    [
+     "Bedrooms 2–5",
+     "Two ensuites, one shared bath"
+    ],
+    [
+     "Lower level",
+     "Playroom, guest suite, laundry"
+    ]
+   ],
+   "status": "Coming soon"
+  }
+ ]
 }
